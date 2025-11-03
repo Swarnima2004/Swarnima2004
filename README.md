@@ -64,7 +64,7 @@ Here are some ideas to get you started:
 ### 🏆 Achievements & Badges
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Swarnima_Gupta&theme=rose_pine&no-frame=true&no-bg=true&margin-w=15" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Swarnima2004&theme=rose_pine&no-frame=true&no-bg=true&margin-w=15" />
 </p>
 
 ---
@@ -72,12 +72,12 @@ Here are some ideas to get you started:
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Swarnima_Gupta&show_icons=true&theme=rose_pine&hide_border=true&count_private=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swarnima_Gupta&layout=compact&theme=rose_pine&hide_border=true" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Swarnima2004&show_icons=true&theme=rose_pine&hide_border=true&count_private=true" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swarnima2004&layout=compact&theme=rose_pine&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Swarnima_Gupta&theme=rose_pine&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Swarnima2004&theme=rose_pine&hide_border=true" />
 </p>
 
 ---
